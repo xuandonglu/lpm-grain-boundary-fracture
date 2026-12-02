@@ -1,0 +1,7 @@
+{
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "scipy": "1.18.0",
+  "platform": "Windows",
+  "threads": 1
+}

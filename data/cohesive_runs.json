@@ -1,0 +1,735 @@
+[
+  {
+    "id": "multigrain_controls_s1_single_crystal",
+    "source_tag": "pxt0_s1_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s1_single_crystal/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s1_single_crystal/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s1",
+      "single crystal"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s2_single_crystal",
+    "source_tag": "pxt0_s2_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s2_single_crystal/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s2_single_crystal/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s2",
+      "single crystal"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s3_single_crystal",
+    "source_tag": "pxt0_s3_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s3_single_crystal/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s3_single_crystal/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s3",
+      "single crystal"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s4_single_crystal",
+    "source_tag": "pxt0_s4_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s4_single_crystal/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s4_single_crystal/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s4",
+      "single crystal"
+    ]
+  },
+  {
+    "id": "appendix_cost_mu_0p001_s1",
+    "source_tag": "pxtE_s1_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/appendix_cost_mu_0p001_s1/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_cost_mu_0p001_s1/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_cost_mu_0p001_s2",
+    "source_tag": "pxtE_s2_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/appendix_cost_mu_0p001_s2/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_cost_mu_0p001_s2/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_cost_mu_0p001_s3",
+    "source_tag": "pxtE_s3_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/appendix_cost_mu_0p001_s3/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_cost_mu_0p001_s3/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_cost_mu_0p001_s4",
+    "source_tag": "pxtE_s4_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/appendix_cost_mu_0p001_s4/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_cost_mu_0p001_s4/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "multigrain_controls_s1_coupling_mu_1e_1",
+    "source_tag": "pxtEm1_s1_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s1_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s1_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s1",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s2_coupling_mu_1e_1",
+    "source_tag": "pxtEm1_s2_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s2_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s2_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s2",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s3_coupling_mu_1e_1",
+    "source_tag": "pxtEm1_s3_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s3_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s3_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s3",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s4_coupling_mu_1e_1",
+    "source_tag": "pxtEm1_s4_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s4_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s4_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s4",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s1_merged_energy_matched",
+    "source_tag": "pxtJm_s1_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s1_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s1_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s1",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s2_merged_energy_matched",
+    "source_tag": "pxtJm_s2_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s2_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s2_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s2",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s3_merged_energy_matched",
+    "source_tag": "pxtJm_s3_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s3_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s3_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s3",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s4_merged_energy_matched",
+    "source_tag": "pxtJm_s4_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s4_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s4_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s4",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "multigrain_controls_s1_merged_plain_g_1",
+    "source_tag": "pxtJn_s1_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/multigrain_controls_s1_merged_plain_g_1/history.txt.gz",
+      "events": "data/raw/cohesive/multigrain_controls_s1_merged_plain_g_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "multigrain_controls",
+      "-_s1",
+      "merged, plain (g = 1)"
+    ]
+  },
+  {
+    "id": "tensile_initiation_transparent_pxtu_s2_coupling_mu_1e_1",
+    "source_tag": "pxtu2W1_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_transparent_pxtu_s2_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_transparent_pxtu_s2_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "transparent PXTU_s2",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "tensile_initiation_transparent_pxtu_s2_merged_energy_matched",
+    "source_tag": "pxtu2m_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_transparent_pxtu_s2_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_transparent_pxtu_s2_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "transparent PXTU_s2",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "tensile_initiation_transparent_pxtu_s1_single_crystal_pxtuz_s1",
+    "source_tag": "pxtuz1_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_transparent_pxtu_s1_single_crystal_pxtuz_s1/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_transparent_pxtu_s1_single_crystal_pxtuz_s1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "transparent PXTU_s1",
+      "single crystal (PXTUz_s1)"
+    ]
+  },
+  {
+    "id": "tensile_initiation_misoriented_px_s1_f0_merged_energy_matched",
+    "source_tag": "pxu1m_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_misoriented_px_s1_f0_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_misoriented_px_s1_f0_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "misoriented PX_s1_f0",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "tensile_initiation_misoriented_px_s2_f0_merged_energy_matched",
+    "source_tag": "pxu2m_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_misoriented_px_s2_f0_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_misoriented_px_s2_f0_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "misoriented PX_s2_f0",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "tensile_initiation_misoriented_px_s3_f0_merged_energy_matched",
+    "source_tag": "pxu3m_naive_e19",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_misoriented_px_s3_f0_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_misoriented_px_s3_f0_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "misoriented PX_s3_f0",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "tensile_initiation_misoriented_px_s1_f0_coupling_mu_1e_1",
+    "source_tag": "pxuW1_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_misoriented_px_s1_f0_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_misoriented_px_s1_f0_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "misoriented PX_s1_f0",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "tensile_initiation_misoriented_px_s2_f0_coupling_mu_1e_1",
+    "source_tag": "pxuW2_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_misoriented_px_s2_f0_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_misoriented_px_s2_f0_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "misoriented PX_s2_f0",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "tensile_initiation_misoriented_px_s3_f0_coupling_mu_1e_1",
+    "source_tag": "pxuW3_ghost_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/tensile_initiation_misoriented_px_s3_f0_coupling_mu_1e_1/history.txt.gz",
+      "events": "data/raw/cohesive/tensile_initiation_misoriented_px_s3_f0_coupling_mu_1e_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "tensile_initiation",
+      "misoriented PX_s3_f0",
+      "coupling, mu 1e-1"
+    ]
+  },
+  {
+    "id": "bicrystal_reference",
+    "source_tag": "sc13r_e18",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_reference/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_reference/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "reference"
+    ]
+  },
+  {
+    "id": "crossing_ghost_aligned_layers",
+    "source_tag": "shR0W1_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/crossing_ghost_aligned_layers/history.txt.gz",
+      "events": "data/raw/cohesive/crossing_ghost_aligned_layers/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "coupling",
+      "1"
+    ]
+  },
+  {
+    "id": "appendix_support_shr0_e19c",
+    "source_tag": "shR0_e19c",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr0_e19c/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr0_e19c/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shr0_e19cm025",
+    "source_tag": "shR0_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr0_e19cm025/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr0_e19cm025/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shr0_e19ct05",
+    "source_tag": "shR0_e19ct05",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr0_e19ct05/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr0_e19ct05/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shr0_f19",
+    "source_tag": "shR0_f19",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr0_f19/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr0_f19/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "crossing_ghost_shifted_layers",
+    "source_tag": "shRW1_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/crossing_ghost_shifted_layers/history.txt.gz",
+      "events": "data/raw/cohesive/crossing_ghost_shifted_layers/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "coupling",
+      "2"
+    ]
+  },
+  {
+    "id": "crossing_ghost_coincident",
+    "source_tag": "shRZW1_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/crossing_ghost_coincident/history.txt.gz",
+      "events": "data/raw/cohesive/crossing_ghost_coincident/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "coupling",
+      "0"
+    ]
+  },
+  {
+    "id": "appendix_support_shr_e18",
+    "source_tag": "shR_e18",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr_e18/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr_e18/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shr_e19c",
+    "source_tag": "shR_e19c",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr_e19c/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr_e19c/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shr_e19cm025",
+    "source_tag": "shR_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr_e19cm025/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr_e19cm025/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shr_e19ct05",
+    "source_tag": "shR_e19ct05",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shr_e19ct05/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shr_e19ct05/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "crossing_energy_matched_shifted_layers",
+    "source_tag": "shRm1_e19",
+    "files": {
+      "history": "data/raw/cohesive/crossing_energy_matched_shifted_layers/history.txt.gz",
+      "events": "data/raw/cohesive/crossing_energy_matched_shifted_layers/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "merged, energy-matched",
+      "2"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_crossing_merged_energy_matched_0",
+    "source_tag": "shRmZ_e19",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crossing_merged_energy_matched_0/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crossing_merged_energy_matched_0/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "merged, energy-matched",
+      "0"
+    ]
+  },
+  {
+    "id": "crossing_energy_matched_half_layer_offset",
+    "source_tag": "shRmq_e19",
+    "files": {
+      "history": "data/raw/cohesive/crossing_energy_matched_half_layer_offset/history.txt.gz",
+      "events": "data/raw/cohesive/crossing_energy_matched_half_layer_offset/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "merged, energy-matched",
+      "3"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_crossing_merged_plain_g_1_1",
+    "source_tag": "shRnN0_e19",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_1/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "merged, plain (g = 1)",
+      "1"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_crossing_merged_plain_g_1_2",
+    "source_tag": "shRnN1_e19",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_2/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_2/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "merged, plain (g = 1)",
+      "2"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_crossing_merged_plain_g_1_0",
+    "source_tag": "shRnNZ_e19",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_0/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_0/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "merged, plain (g = 1)",
+      "0"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_crossing_merged_plain_g_1_3",
+    "source_tag": "shRnNq_e19",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_3/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crossing_merged_plain_g_1_3/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "merged, plain (g = 1)",
+      "3"
+    ]
+  },
+  {
+    "id": "crossing_ghost_half_layer_offset",
+    "source_tag": "shRqW1_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/crossing_ghost_half_layer_offset/history.txt.gz",
+      "events": "data/raw/cohesive/crossing_ghost_half_layer_offset/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crossing",
+      "coupling",
+      "3"
+    ]
+  },
+  {
+    "id": "appendix_support_shrq_e19c",
+    "source_tag": "shRq_e19c",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shrq_e19c/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shrq_e19c/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shrq_e19cm025",
+    "source_tag": "shRq_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shrq_e19cm025/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shrq_e19cm025/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shrq_e19ct05",
+    "source_tag": "shRq_e19ct05",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shrq_e19ct05/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shrq_e19ct05/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "appendix_support_shrq_f19",
+    "source_tag": "shRq_f19",
+    "files": {
+      "history": "data/raw/cohesive/appendix_support_shrq_f19/history.txt.gz",
+      "events": "data/raw/cohesive/appendix_support_shrq_f19/events.txt.gz"
+    },
+    "scope": "appendix",
+    "context": []
+  },
+  {
+    "id": "bicrystal_controls_crack_on_the_junction_coupling_0",
+    "source_tag": "sp0RW1_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crack_on_the_junction_coupling_0/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crack_on_the_junction_coupling_0/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crack on the junction",
+      "coupling",
+      "0"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_crack_on_the_junction_merged_energy_matched",
+    "source_tag": "sp0Rm_e19lo",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crack_on_the_junction_merged_energy_matched/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crack_on_the_junction_merged_energy_matched/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crack on the junction",
+      "merged, energy-matched"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_crack_on_the_junction_merged_plain_g_1",
+    "source_tag": "sp0RnN_e19lo",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_crack_on_the_junction_merged_plain_g_1/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_crack_on_the_junction_merged_plain_g_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "crack on the junction",
+      "merged, plain (g = 1)"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_parallel_junction_2_h_above_coupling_0",
+    "source_tag": "spRW1_e19cm025",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_parallel_junction_2_h_above_coupling_0/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_parallel_junction_2_h_above_coupling_0/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "parallel, junction 2 h above",
+      "coupling",
+      "0"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_parallel_junction_2_h_above_merged_energy_matched_0",
+    "source_tag": "spRm_e19",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_parallel_junction_2_h_above_merged_energy_matched_0/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_parallel_junction_2_h_above_merged_energy_matched_0/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "parallel, junction 2 h above",
+      "merged, energy-matched",
+      "0"
+    ]
+  },
+  {
+    "id": "bicrystal_controls_parallel_junction_2_h_above_merged_plain_g_1",
+    "source_tag": "spRnN_e19lo",
+    "files": {
+      "history": "data/raw/cohesive/bicrystal_controls_parallel_junction_2_h_above_merged_plain_g_1/history.txt.gz",
+      "events": "data/raw/cohesive/bicrystal_controls_parallel_junction_2_h_above_merged_plain_g_1/events.txt.gz"
+    },
+    "scope": "main",
+    "context": [
+      "bicrystal_controls",
+      "parallel, junction 2 h above",
+      "merged, plain (g = 1)"
+    ]
+  }
+]

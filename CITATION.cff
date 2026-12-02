@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the experimental sources listed in NOTICE.md."
+type: software
+title: "Ghost coupling of rotated grain lattices in the nonlocal lattice particle method"
+version: 0.1.0
+date-released: 2026-12-01
+repository-code: "https://github.com/xuandonglu/lpm-grain-boundary-fracture"
+authors:
+  - family-names: Lu
+    given-names: Xuandong
+  - family-names: Liu
+    given-names: Yongming
